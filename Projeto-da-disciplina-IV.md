@@ -8,5 +8,4 @@
 ![Screenshot_6](https://user-images.githubusercontent.com/39192577/67167724-87676680-f373-11e9-9034-09bc5bf3e2a4.jpg) 
 
 ![dom](https://user-images.githubusercontent.com/39192577/69013610-dac3d900-0960-11ea-931c-2f3f30d31b70.jpeg)
-![seqq](https://user-images.githubusercontent.com/39192577/69013693-d2b86900-0961-11ea-9011-ebcd5f7c4937.jpg)
 ![prj](https://user-images.githubusercontent.com/39192577/69013734-3b9fe100-0962-11ea-9f3f-0ed726c40502.jpg)
